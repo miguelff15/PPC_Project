@@ -1,7 +1,7 @@
 # HOW TO RUN THE PROJECT AND SOME OTHER NOTES
 
 
-## Notes about the code and the report:##
+## Notes about the code and the report:
 -RQ2 p25 target values for each instance were calculated by executing ../code/tsp/src/main/java/tsp/benchmark/Calibration.java file.
 
 -In processamento_RQ1 there are 4 files of rq1_machineX..json because the first group (block,cyclic and dynamic16) were run 
