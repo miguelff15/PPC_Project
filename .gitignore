@@ -1,4 +1,4 @@
-tsp/target/
-tsp/.venv/
+code/tsp/target/
+code/tsp/.venv/
 .venv
 dependency-reduced-pom.xml
