@@ -23,7 +23,7 @@ but they can be run all in one time (for each machine), and the python file is r
 
 -In each machine:
     -Set the terminal to: code/tsp 
-    -Run: mvn clean package (to compile the code)
+    -Run: mvn clean package (to compile the Java code)
 
     -For each Rq 1, 2 and 3
         -Run: taskset -c 0-15 java -jar target/benchmarks.jar RqX -rf json -rff rqX_machineY.json 2>&1 | tee rqX_machineY.log
@@ -41,5 +41,5 @@ but they can be run all in one time (for each machine), and the python file is r
     If RQ2 run: python3 process_RQ2.py --m1 rq2_maquina1.json --m2 rq2_maquina2.json --out resultados_rq2
     If RQ3 run: python3 process_RQ3.py --m1 rq3_maquina1.json --base-m1 rq1_maquina1.json --m2 rq3_maquina2.json --base-m2 rq1_maquina2.json --out resultados_rq3
 
--After executing this, in the resultados_rqX folder it will be created similar plots presented in the report and some other files that help to analyse the data (hipotesis tests in .csv files).
+-After executing this, in the resultados_rqX folder it will be created similar plots presented in the report and some other files that help to analyze the data (hypothesis tests in .csv files).
 
