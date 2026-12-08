@@ -1,0 +1,5 @@
+"Benchmark","Mode","Threads","Samples","Score","Score Error (99,9%)","Unit","Param: instanceName"
+"tsp.benchmark.CandidateListInitBenchmark.buildCandidateLists","ss",1,30,"122,879867","0,419970","ms/op",pr1002
+"tsp.benchmark.CandidateListInitBenchmark.buildCandidateLists","ss",1,30,"793,984285","23,156599","ms/op",pr2392
+"tsp.benchmark.CandidateListInitBenchmark.buildCandidateLists","ss",1,30,"4715,216472","194,582086","ms/op",fnl4461
+"tsp.benchmark.CandidateListInitBenchmark.buildCandidateLists","ss",1,30,"7276,145111","36,195006","ms/op",rl5934

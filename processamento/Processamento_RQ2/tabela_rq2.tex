@@ -1,0 +1,35 @@
+\begin{table*}[t]
+\centering
+\caption{RQ2 Time-to-Target (\texttt{p25}, $n=30$ paired seeds): median (IQR) in ms, paired Wilcoxon $p$-value, and Cliff's $\delta$ ($\delta > 0$ favors \texttt{intra}). Bold values indicate statistically significant winners ($\alpha = 0.025$). All runs achieved a 100\% success rate within the 120\,s timeout unless noted.}
+\label{tab:rq2_results}
+\footnotesize
+\setlength{\tabcolsep}{3.6pt}
+\begin{tabular}{lr|rrrr|rrrr}
+\toprule
+ & & \multicolumn{4}{c|}{\textbf{Machine 1}} & \multicolumn{4}{c}{\textbf{Machine 2}} \\
+\cmidrule(lr){3-6} \cmidrule(lr){7-10}
+\textbf{Instance} & \textbf{$N$} & \textbf{Intra (ms)} & \textbf{Inter (ms)} & \textbf{$p$-val} & \textbf{$\delta$} & \textbf{Intra (ms)} & \textbf{Inter (ms)} & \textbf{$p$-val} & \textbf{$\delta$} \\
+\midrule
+\multirow{4}{*}{\texttt{pr1002}} & 2 & 881.5 (1,014.2) & 920.0 (979.8) & 0.061 & 0.04 & \textbf{749.4 (886.5)} & 805.3 (852.4) & 0.020 & 0.04 \\
+ & 4 & 452.2 (527.5) & \textbf{424.4 (496.6)} & $<$0.001 & 0.26 & 395.5 (467.4) & \textbf{370.8 (444.6)} & $<$0.001 & 0.28 \\
+ & 8 & \textbf{258.9 (286.9)} & 414.7 (16.7) & $<$0.001 & 0.50 & \textbf{241.6 (258.6)} & 361.1 (14.5) & $<$0.001 & 0.47 \\
+ & 16 & \textbf{258.9 (302.3)} & 814.9 (34.8) & $<$0.001 & 1.00 & \textbf{239.6 (274.0)} & 717.8 (17.1) & $<$0.001 & 1.00 \\
+\midrule
+\multirow{4}{*}{\texttt{pr2392}} & 2 & 10,240 (10,289) & \textbf{9,961 (9,929)} & $<$0.001 & 0.16 & 8,891 (8,952) & \textbf{8,675 (8,635)} & $<$0.001 & 0.16 \\
+ & 4 & 5,143 (5,215) & \textbf{4,849 (5,167)} & $<$0.001 & 0.28 & 4,501 (4,555) & \textbf{4,259 (4,497)} & $<$0.001 & 0.29 \\
+ & 8 & \textbf{2,663 (2,692)} & 4,676 (308) & $<$0.001 & 0.96 & \textbf{2,383 (2,402)} & 4,064 (285) & $<$0.001 & 0.96 \\
+ & 16 & \textbf{2,665 (2,697)} & 8,683 (1,268) & $<$0.001 & 1.00 & \textbf{2,433 (2,467)} & 7,675 (1,120) & $<$0.001 & 1.00 \\
+\midrule
+\multirow{4}{*}{\texttt{fnl4461}} & 2 & \textbf{50,035 (50,521)} & 64,811 (64,736) & $<$0.001 & 0.10 & \textbf{43,865 (44,109)} & 56,933 (56,887) & $<$0.001 & 0.10 \\
+ & 4 & \textbf{25,105 (25,363)} & 30,780 (31,643) & $<$0.001 & 0.46 & \textbf{22,048 (22,501)} & 27,537 (28,385) & $<$0.001 & 0.46 \\
+ & 8 & \textbf{12,762 (12,892)} & 30,398 (768) & $<$0.001 & 1.00 & \textbf{11,259 (11,415)} & 26,679 (702) & $<$0.001 & 1.00 \\
+ & 16 & \textbf{12,732 (12,871)} & 60,236 (3,074) & $<$0.001 & 1.00 & \textbf{11,368 (11,492)} & 53,426 (3,053) & $<$0.001 & 1.00 \\
+\midrule
+\multirow{4}{*}{\texttt{rl5934}} & 2 & 120,000\textsuperscript{a} (75,912) & 120,000\textsuperscript{a} (77,314) & 0.638 & -0.02 & 120,000\textsuperscript{b} (81,506) & 120,000\textsuperscript{b} (82,942) & 0.638 & -0.08 \\
+ & 4 & \textbf{77,183\textsuperscript{c} (66,750)} & 84,220\textsuperscript{c} (44,926) & $<$0.001 & 0.17 & \textbf{67,710 (58,300)} & 74,007 (38,670) & $<$0.001 & 0.18 \\
+ & 8 & \textbf{39,096 (33,810)} & 41,740 (5,312) & $<$0.001 & 0.18 & \textbf{34,370 (29,688)} & 37,111 (5,114) & $<$0.001 & 0.23 \\
+ & 16 & \textbf{39,040 (33,745)} & 78,142 (9,060) & $<$0.001 & 0.98 & \textbf{34,681 (30,008)} & 69,370 (8,527) & $<$0.001 & 0.97 \\
+\bottomrule
+\multicolumn{10}{l}{\scriptsize \textsuperscript{a}Success rate: 40\% (\texttt{intra}) vs.\ 30\% (\texttt{inter}). \quad \textsuperscript{b}Success rate: 40\% (\texttt{intra}) vs.\ 40\% (\texttt{inter}). \quad \textsuperscript{c}Success rate: 90\% (\texttt{intra}) vs.\ 90\% (\texttt{inter}).}
+\end{tabular}
+\end{table*}
